@@ -30,4 +30,4 @@ unstructured
 pytube
 numexpr
 huggingface_hub
-dogs
+ddgs
